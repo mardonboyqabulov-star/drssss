@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0b0d1a;
+}
+
+.header {
+    height: 72px;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(90deg, #0b0d1a, #12142a);
+}
+
+.logo {
+    color: #a78bfa;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.menu {
+    position: relative;
+}
+
+.menu-btn {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.menu-btn span {
+    font-size: 12px;
+    margin-left: 4px;
+}
+
+.dropdown {
+    position: absolute;
+    top: 40px;
+    left: 0;
+    background: #000;
+    border-radius: 10px;
+    padding: 6px 0;
+    min-width: 150px;
+    display: none;
+}
+
+.dropdown a {
+    display: block;
+    padding: 8px 14px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.dropdown a:hover {
+    background: #1a1a1a;
+}
+
+.menu:hover .dropdown {
+    display: block;
+}
+
+
+.meyin {
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 12px;
+    border-radius: 50px;
+    
+}
+
+.h5 {
+    color: #a78bfa;
+}
+
+.auth {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.reg {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.login {
+    background: #c4b5fd;
+    color: #000;
+    padding: 8px 20px;
+    border-radius: 14px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+body {
+    background: radial-gradient(circle at top, #14162b, #090b16);
+    color: #fff;
+}
+
+.cards {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    padding: 80px 40px;
+}
+
+.card {
+    width: 240px;
+    text-align: center;
+    position: relative;
+}
+
+.card img {
+    height: 320px;
+    object-fit: contain;
+    margin-bottom: -40px;
+}
+
+.card.active img {
+    border: 2px solid #a855f7;
+    padding: 8px;
+}
+
+.card-body {
+    background: #1a1c2f;
+    border-radius: 24px;
+    padding: 50px 18px 24px;
+}
+
+.card-body h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.temp {
+    display: flex;
+    gap: 50px;
+}
+
+.card-body p {
+    font-size: 13px;
+    color: #cfcfe6;
+    line-height: 1.5;
+}
+
+.bji {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.bigy {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
